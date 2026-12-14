@@ -47,6 +47,8 @@ If there is no useful new change or an existing pull request already covers it,
 call `noop` with a reason. If a required file or source is unavailable, call
 `report_incomplete` and do not propose unsupported changes.
 
-Otherwise, use `safe-outputs` with `create-pull-request` to open a pull request
-for Mona to review, summarizing the changes and their sources. Do not write
-directly to main.
+Otherwise:
+
+Open a pull request for Mona to review.
+Use `safe-outputs` with `create-pull-request`, summarizing the changes and their
+sources. Do not write directly to main.
